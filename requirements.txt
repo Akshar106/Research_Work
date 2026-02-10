@@ -1,0 +1,36 @@
+# Core
+numpy
+pandas
+scipy
+tqdm
+cv2
+
+# NLP basics
+nltk
+spacy
+textblob
+vaderSentiment
+
+# Deep learning / Transformers
+torch
+transformers
+sentence-transformers
+
+# Topic modeling
+bertopic
+hdbscan
+umap-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Utilities
+scikit-learn
+pyyaml
+python-dotenv
+
+# Jupyter
+jupyter
+ipykernel

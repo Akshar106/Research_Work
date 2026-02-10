@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.env/
+
+# Data (never commit)
+**/data/
+**/Original Reddit Data/
+**/twitter_depression_dataset/
+**/outputs/
+**/models/
+
+# Large data files
+**/*.parquet
+**/*.csv
+**/*.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
